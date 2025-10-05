@@ -1,0 +1,480 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif  
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+     background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+    color: white;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    background-color: rgba(10, 10, 10, 0.95); 
+    backdrop-filter: blur(6px); 
+    border-bottom: 1px solid rgba(167, 59, 156, 0.3); 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    transition: background-color 0.3s ease;
+}
+
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: black;
+  color: #a73b9c;
+  font-size: 1.4rem;
+}
+footer a {
+  color: #a73b9c;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+.logo{
+    font-size: 3rem;
+    color: #a73b9c;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.logo:hover{
+    transform: scale(1.1);
+}
+
+nav a{
+    font-size: 1.8rem;
+    color: white;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active{
+    color: #a73b9c;
+    border-bottom: 3px solid #a73b9c;
+}
+
+section{
+    min-height: 100vh;
+    padding: 5rem 9% 5rem;
+}
+
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    background-color: black;
+}
+
+.home .home-content h1{
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+span{
+    color: #a73b9c;
+}
+
+.home-content h3{
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.home-content p{
+    font-size: 1.6rem;
+}
+
+.home-img{
+    border-radius: 50%;
+}
+
+.home-img img{
+    position: relative;
+    width: 30vw;
+    border-radius: 50%;
+    box-shadow: 0 0 25px solid #a73b9c;
+    cursor: pointer;
+    transition: 0.2s linear;
+    filter: grayscale(100%);
+}
+
+.home-img img:hover{
+    font-size: 1.8rem;
+    font-weight: 500;
+     filter: grayscale(0%);
+     transform: scale(1.05);
+}
+
+.social-icons a{
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    background-color: transparent;
+    border: 0.2rem solid #a73b9c;
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    transition: 0.3s ease;
+    color: #a73b9c;
+}
+
+.social-icons a:hover{
+    color: black;
+    transform: scale(1.3) translateY(-5px);
+    background-color: #a73b9c;
+    box-shadow: 0  0 25px #a73b9c;
+}
+
+.btn{
+    display: inline-block;
+    padding: 1rem 2.8rem;
+    background-color: black;
+    border-radius: 4rem;
+    font-size: 1.6rem;
+    color: #a73b9c;
+    letter-spacing: 0.3rem;
+    font-weight: 600;
+    border: 2px solid #a73b9c;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.btn:hover{
+    transform: scale3d(1.03);
+    background-color: #a73b9c;
+    color: black;
+    box-shadow: 0 0 25px #a73b9c;
+}
+
+.typing-text{
+    font-size: 34px;
+    font-weight: 600;
+    min-width: 280px;
+}
+
+.typing-text span{
+    position: relative;
+}
+
+.typing-text span::before{
+    content: "software Developer";
+    color: #a73b9c;
+    animation: words 20s infinite;
+}
+
+.typing-text span::after{
+    content: "";
+    background-color: black;
+    position: absolute;
+    width: calc(100% + 8px);
+    height: 100%;
+    border-left: 3px solid black;
+    right: -8;
+    animation: cursor 0.6s infinite;
+}
+
+@keyframes cursor{
+    to{
+        border-left: 3px solid #a73b9c;
+    }
+}
+
+@keyframes words{
+    0%, 20%{
+        content: "Learner";
+    }
+    21%, 40%{
+        content: "Developer";
+    }
+    41%, 60%{
+        content: "Programmer";
+    }
+    61%, 80%{
+        content: "Student";
+    }
+    81%, 100%{
+        content: "Gamer";
+    }
+}
+
+/* ABOUT ME */
+.about-me {
+  text-align: center;
+}
+
+.about-me img {
+  width: 180px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.about-me p {
+  font-size: 1.5rem;
+  max-width: 600px;
+  margin: 15px auto;
+  color: white;
+}
+
+.about-text {
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 1.6rem;
+  line-height: 1.8;
+  color: #ddd;
+  max-width: 700px;
+  margin: 10px auto;
+  text-align: center;
+}
+
+.about-text h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #a73b9c;
+}
+
+.highlight {
+  color: #a73b9c;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.highlight:hover {
+  color: #f4d03f;
+  text-shadow: 0 0 10px #f4d03f;
+}
+
+.name-sticker {
+    position: relative;
+    display: inline-block;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.name-sticker img {
+    width: 250px; 
+    display: block;
+    border-radius: 50%;
+}
+
+.name-sticker .my-name {
+    position: absolute;
+    bottom: 20px; 
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #600; 
+    font-family: "Arial", sans-serif;
+}
+
+
+
+/* CV SECTIONS */
+.section-title {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2.5rem;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 4px;
+  background: #a73b9c;
+  margin: 1rem auto 0 auto;
+  border-radius: 5px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.timeline-item {
+  background-color: #111;
+  border: 1px solid #a73b9c;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(167, 59, 156, 0.1);
+  transition: all 0.3s ease;
+}
+
+.timeline-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px rgba(167, 59, 156, 0.3);
+}
+
+.timeline-item h3 {
+  font-size: 1.8rem;
+  color: #a73b9c;
+  margin-bottom: 0.5rem;
+}
+
+.timeline-item h3 span {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+
+.timeline-item .time {
+  color: #bbb;
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.timeline-item .description {
+  font-size: 1.5rem;
+  color: #ddd;
+  line-height: 1.6;
+}
+
+/* PORTFOLIO */
+.intro {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #666;
+}
+
+.logo-portfolio {
+  text-align: center;
+  margin-top: 70px;
+  font-size: 3rem;
+    color: #a73b9c;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo-portfolio:hover {
+  transform: scale(1.1);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  background: #a73b9c;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.project-card h3 {
+  margin-bottom: 10px;
+  color: white;
+}
+
+.project-card p {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  background: #f4d03f;
+  color: #222;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.project-card a:hover {
+  background: #222;
+  color: #f4d03f;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+  }
+
+  .about-me img {
+    width: 140px;
+  }
+}
+@media (max-width: 1000px){
+    .home{
+        gap: 4rem;
+    }
+}
+
+@media(max-width:995px){
+    .home{
+        flex-direction: column;
+        margin: 5rem 4rem;
+    }
+
+    .home .home-content h3{
+        font-size: 2.5rem;
+    }
+
+    .home-content h1{
+        font-size: 5rem;
+    }
+
+    .home-img img{
+        width: 70vw;
+        margin-top: 4rem;
+    }
+}
